@@ -924,5 +924,37 @@
         "impact": "yes"
       }
     ]
+  },
+  {
+    "id": "CIX-2026-020",
+    "name": "Original ReImagined Purchase Intent Test",
+    "project": "Original Reimagined",
+    "ptag": "P2",
+    "teams": [
+      "Category Management"
+    ],
+    "categories": [
+      "Mattress"
+    ],
+    "markets": [
+      "DE",
+      "FR",
+      "AU",
+      "MX",
+      "UK"
+    ],
+    "pocs": [
+      "Sofija"
+    ],
+    "start": "2026-11",
+    "end": "2026-11",
+    "insights": [
+      {
+        "desc": "SMART GOAL: \"rank top 2 against 3 key competitors on purchase intent\"",
+        "impl": true,
+        "ready": true,
+        "impact": "yes"
+      }
+    ]
   }
 ]
