@@ -389,8 +389,8 @@
       {
         "desc": "\"JP consumer evidence requirements are one of the highest in the dataset - product claims must be proven\" Action 1: Audit and update JP webshop comms Timeline: June-July 2026 Action 2: Collect scientific claims for use across webshop and paid media; update website Timeline: July 2026",
         "impl": true,
-        "ready": false,
-        "impact": ""
+        "ready": true,
+        "impact": "yes"
       },
       {
         "desc": "\"JP consumers respond to brands that signal safety, reliability, heritage, and institutional credibility\" Action 1: Apply for local recognition and awards, including JIS certification Timeline: July-August 2026 Action 2: Showcase JIS recognition across webshop, paid media and CRM Timeline: July 2026",
