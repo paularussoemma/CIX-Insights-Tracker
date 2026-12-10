@@ -733,24 +733,6 @@
     "end": "2026-09",
     "insights": [
       {
-        "desc": "\"The store team expressed a clear need to issue refunds as store credit or coupons to retain customers within the franchise network rather than losing them to full cash refunds.\" \t\nAction: Scope store credit and coupon issuance as a medium-term EVA franchise feature to reduce refund churn and retain customers in the network. Co-create with EVA & New Black. Priority: Medium.",
-        "impl": true,
-        "ready": false,
-        "impact": ""
-      },
-      {
-        "desc": "\"The store team expressed interest in dropshipping, the ability to buy in-store and have the item delivered to a different address, as a desired capability. \tConduct a legal and operational feasibility assessment of dropshipping within the franchise model. Map the data privacy constraints (customer personal data, order fulfilment on behalf of franchise).\" \nAction: Explore a Partner-Store-managed dropshipping pilot where Emma enables catalogue access but the franchise retains order ownership. Co-create with EVA, Legal, and MK1. Priority: LOW (legal review required first).",
-        "impl": true,
-        "ready": false,
-        "impact": ""
-      },
-      {
-        "desc": "\"The store team confirmed the need for a pickup verification, allowing a third party to collect an order on behalf of the customer.\"\nAction: Confirm pickup verification is functioning correctly across all roles and stores in the franchise rollout. Document as a resolved need and include in the EVA onboarding materials for future franchise partners.",
-        "impl": true,
-        "ready": false,
-        "impact": ""
-      },
-      {
         "desc": "Insights from research led to blueprint mapping and generated the Franchise Backbone P1 workstreams and smart goals for Q4 and beyond",
         "impl": true,
         "ready": true,
